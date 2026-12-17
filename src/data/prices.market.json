@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T15:30:37.334Z",
+  "generatedAt": "2026-12-17T11:07:22.798Z",
   "sources": {
     "ahanonline": {
       "titleFa": "آهن آنلاین",
       "url": "https://www.ahanonline.com/",
       "status": "ok",
-      "fetchedAt": "2026-12-16T15:30:32.999Z",
-      "lastGoodAt": "2026-12-16T15:30:32.999Z",
+      "fetchedAt": "2026-12-17T11:07:18.978Z",
+      "lastGoodAt": "2026-12-17T11:07:18.978Z",
       "errorFa": null
     }
   },
@@ -45,7 +45,7 @@
       "changePct": 0,
       "unit": "kg",
       "currency": "IRT",
-      "capturedAt": "2026-12-16T15:30:32.999Z",
+      "capturedAt": "2026-12-17T11:07:18.978Z",
       "status": "ok"
     },
     {
@@ -57,7 +57,7 @@
       "changePct": 0,
       "unit": "kg",
       "currency": "IRT",
-      "capturedAt": "2026-12-16T15:30:32.999Z",
+      "capturedAt": "2026-12-17T11:07:18.978Z",
       "status": "ok"
     },
     {
@@ -69,7 +69,7 @@
       "changePct": 0,
       "unit": "kg",
       "currency": "IRT",
-      "capturedAt": "2026-12-16T15:30:32.999Z",
+      "capturedAt": "2026-12-17T11:07:18.978Z",
       "status": "ok"
     },
     {
@@ -81,7 +81,7 @@
       "changePct": 0,
       "unit": "kg",
       "currency": "IRT",
-      "capturedAt": "2026-12-16T15:30:32.999Z",
+      "capturedAt": "2026-12-17T11:07:18.978Z",
       "status": "ok"
     },
     {
@@ -93,7 +93,7 @@
       "changePct": 0,
       "unit": "kg",
       "currency": "IRT",
-      "capturedAt": "2026-12-16T15:30:32.999Z",
+      "capturedAt": "2026-12-17T11:07:18.978Z",
       "status": "ok"
     },
     {
@@ -105,7 +105,7 @@
       "changePct": 0,
       "unit": "kg",
       "currency": "IRT",
-      "capturedAt": "2026-12-16T15:30:32.999Z",
+      "capturedAt": "2026-12-17T11:07:18.978Z",
       "status": "ok"
     },
     {
@@ -113,11 +113,11 @@
       "sourceId": "ahanonline",
       "sourceUrl": "https://www.ahanonline.com/product-category/%D8%AA%DB%8C%D8%B1%D8%A2%D9%87%D9%86-%D9%88-%D9%87%D8%A7%D8%B4/%D8%AA%DB%8C%D8%B1%D8%A2%D9%87%D9%86/",
       "price": 122857,
-      "previousPrice": 124451,
-      "changePct": -1.28,
+      "previousPrice": 122857,
+      "changePct": 0,
       "unit": "kg",
       "currency": "IRT",
-      "capturedAt": "2026-12-16T15:30:32.999Z",
+      "capturedAt": "2026-12-17T11:07:18.978Z",
       "status": "ok"
     },
     {
@@ -125,11 +125,11 @@
       "sourceId": "ahanonline",
       "sourceUrl": "https://www.ahanonline.com/product-category/%D8%AA%DB%8C%D8%B1%D8%A2%D9%87%D9%86-%D9%88-%D9%87%D8%A7%D8%B4/%D8%AA%DB%8C%D8%B1%D8%A2%D9%87%D9%86/",
       "price": 123203,
-      "previousPrice": 124521,
-      "changePct": -1.06,
+      "previousPrice": 123203,
+      "changePct": 0,
       "unit": "kg",
       "currency": "IRT",
-      "capturedAt": "2026-12-16T15:30:32.999Z",
+      "capturedAt": "2026-12-17T11:07:18.978Z",
       "status": "ok"
     },
     {
@@ -137,11 +137,11 @@
       "sourceId": "ahanonline",
       "sourceUrl": "https://www.ahanonline.com/product-category/%D8%AA%DB%8C%D8%B1%D8%A2%D9%87%D9%86-%D9%88-%D9%87%D8%A7%D8%B4/%D8%AA%DB%8C%D8%B1%D8%A2%D9%87%D9%86/",
       "price": 186183,
-      "previousPrice": 186969,
-      "changePct": -0.42,
+      "previousPrice": 186183,
+      "changePct": 0,
       "unit": "kg",
       "currency": "IRT",
-      "capturedAt": "2026-12-16T15:30:32.999Z",
+      "capturedAt": "2026-12-17T11:07:18.978Z",
       "status": "ok"
     },
     {
